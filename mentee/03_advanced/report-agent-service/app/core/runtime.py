@@ -135,5 +135,5 @@ class Runtime:
 - 생성자 기반 선택적 의존성 주입(settings, repo, embedder, reranker, model_factory)을 통해
   운영 환경의 단일 진입점 조립과 테스트 환경의 경량 모킹을 동일한 클래스로 수용
 - repo 주입 시 Database 생성을 건너뛰고 close()에서도 self.db 존재 여부만 확인해 리소스 소유권 경계를 명확히 분리
-- RagService와 Repository를 Runtime 수준에서 공유하여 Direct RAG와 Agent 간 상태·리소스 중복 생성 방지.
+- RagService와 Repository를 Runtime 수준에서 공유하여 Direct RAG와 Agent 간 상태·리소스 중복 생성 방지
 """
